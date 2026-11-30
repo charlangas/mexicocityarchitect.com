@@ -1,7 +1,7 @@
 import os
 from datetime import datetime
 
-base_url = "https://www.mexicocityarchitect.com"
+base_url = "https://mexicocityarchitect.com"
 output_file = "sitemap.xml"
 
 # Pages to explicitly exclude
@@ -50,7 +50,7 @@ def add_url(path, priority="0.8", changefreq="monthly"):
     if filename in excluded_files or filename.startswith("google") or "_template" in filename:
         return
 
-    url = f"{base_url}/{clean_path}"
+    url = f"{base_url}/" if clean_path == "index.html" else f"{base_url}/{clean_path}"
     last_mod = get_last_mod(path)
     
     xml_content += f"""  <url>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.mexicocityarchitect.com/sitemap.xml
+Sitemap: https://mexicocityarchitect.com/sitemap.xml
