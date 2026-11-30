@@ -4,23 +4,23 @@
         
   <!-- Blog Posts -->
   <url>
-    <loc>https://www.mexicocityarchitect.com/blog/buying-property-mexico-city-foreigner</loc>
+    <loc>https://mexicocityarchitect.com/blog/buying-property-mexico-city-foreigner</loc>
     <lastmod>2026-02-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
-      <image:loc>https://www.mexicocityarchitect.com/img/blog-image.jpg</image:loc>
+      <image:loc>https://mexicocityarchitect.com/img/blog-image.jpg</image:loc>
       <image:title>Buying Property in Mexico City as a Foreigner</image:title>
     </image:image>
   </url>
   
   <url>
-    <loc>https://www.mexicocityarchitect.com/blog/renovating-property-mexico-city</loc>
+    <loc>https://mexicocityarchitect.com/blog/renovating-property-mexico-city</loc>
     <lastmod>2026-02-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image>
-      <image:loc>https://www.mexicocityarchitect.com/img/renovation-image.jpg</image:loc>
+      <image:loc>https://mexicocityarchitect.com/img/renovation-image.jpg</image:loc>
       <image:title>Renovating Property in Mexico City</image:title>
     </image:image>
   </url>
